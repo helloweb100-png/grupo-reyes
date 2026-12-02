@@ -386,7 +386,7 @@ html.js .qa.is-open .qa__a{grid-template-rows:1fr}
 .foot__col{display:flex;flex-direction:column;gap:8px;color:var(--muted-dark)}
 .foot__col h3{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-glow);margin-bottom:6px}
 .foot__col a:hover{color:#fff}
-.foot__big{margin-top:clamp(40px,6vw,80px);font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(2.2rem,9.4vw,9rem);line-height:1;letter-spacing:-.01em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(150,190,255,.45);background:linear-gradient(90deg,#fff var(--f,100%),rgba(255,255,255,0) var(--f,100%));-webkit-background-clip:text;background-clip:text}
+.foot__big{margin-top:clamp(40px,6vw,80px);font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(1.1rem,5.6vw,5.2rem);line-height:1;letter-spacing:-.01em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(150,190,255,.45);background:linear-gradient(90deg,#fff var(--f,100%),rgba(255,255,255,0) var(--f,100%));-webkit-background-clip:text;background-clip:text}
 html.js .foot__big{--f:0%}
 html.reveal-all .foot__big{--f:100%}
 .foot__bot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:28px;border-top:1px solid rgba(92,155,255,.18);margin-top:30px;font-size:.9rem;color:var(--muted-dark)}

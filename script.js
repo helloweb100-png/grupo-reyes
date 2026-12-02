@@ -4,7 +4,7 @@
    ========================================================================== */
 
 /* Único lugar donde vive el número de WhatsApp (10 dígitos, sin lada país). */
-const WHATSAPP = "7737347726";
+const WHATSAPP = "7731070281";
 
 (function () {
   'use strict';
